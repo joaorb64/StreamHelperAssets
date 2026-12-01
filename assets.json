@@ -2287,13 +2287,13 @@
                 "files": {
                     "invs.base_files.7z.001": {
                         "name": "invs.base_files.7z.001",
-                        "size": 2308202
+                        "size": 2396914
                     }
                 },
                 "has_eyesight_data": false,
                 "has_stage_data": false,
                 "name": "Invincible VS",
-                "version": "26.10.16.41873"
+                "version": "26.12.01.74555"
             },
             "full": {
                 "credits": "Ripped from https://invinciblevs.com/",
@@ -2301,13 +2301,13 @@
                 "files": {
                     "invs.full.7z.001": {
                         "name": "invs.full.7z.001",
-                        "size": 38481220
+                        "size": 40837598
                     }
                 },
                 "has_eyesight_data": true,
                 "has_stage_data": false,
                 "name": "Renders",
-                "version": "26.10.29.36023"
+                "version": "26.12.01.74555"
             }
         },
         "name": "Invincible VS"

@@ -5085,7 +5085,8 @@
         "35": {
           "name": "Primal - White"
         }
-      }
+      },
+      "parrygg_slug": "burnette"
     }
   },
   "credits": "Icons ripped from https://dragdown.wiki/wiki/Rivals_of_Aether_II",
@@ -5152,7 +5153,7 @@
     },
     "Stormswept Pillar": {
       "codename": "TempestDoubles",
-      "parrygg_slug": "tempest-doubles",
+      "parrygg_slug": "stormswept-pillar",
       "locale": {
         "fr": "Pilier de la Temp\u00eate"
       }
@@ -5187,21 +5188,21 @@
     },
     "Training Room": {
       "codename": "Training",
-      "parrygg_slug": "training",
+      "parrygg_slug": "training-room",
       "locale": {
         "fr": "Salle d'Entra\u00eenement"
       }
     },
     "Metal Graveyard": {
       "codename": "Graveyard",
-      "parrygg_slug": "graveyard",
+      "parrygg_slug": "metal-graveyard",
       "locale": {
         "fr": "Cimeti\u00e8re de M\u00e9tal"
       }
     },
     "Low Poly Fire Capital": {
       "codename": "LowPoly",
-      "parrygg_slug": "low-poly",
+      "parrygg_slug": "low-poly-fire-capital",
       "locale": {
         "fr": "Capitale du Feu Polygonale"
       }
@@ -5210,37 +5211,43 @@
       "codename": "Arena",
       "locale": {
         "fr": "Ar\u00e8ne Souterraine"
-      }
+      },
+      "parrygg_slug": "underground-arena"
     },
     "Armada Fleet": {
       "codename": "ArmadaFun",
       "locale": {
         "fr": "Flotte Armada"
-      }
+      },
+      "parrygg_slug": "armada-fleet"
     },
     "Crystal Valley": {
       "codename": "CrystalFun",
       "locale": {
         "fr": "Vall\u00e9e de Cristal"
-      }
+      },
+      "parrygg_slug": "crystal-valley"
     },
     "Fire Tower": {
       "codename": "TowerFun",
       "locale": {
         "fr": "Tour du Feu"
-      }
+      },
+      "parrygg_slug": "fire-tower"
     },
     "Frozen Harbor": {
       "codename": "HarborFun",
       "locale": {
         "fr": "Port Gel\u00e9"
-      }
+      },
+      "parrygg_slug": "frozen-harbor"
     },
     "Julesvale Skyline": {
       "codename": "JulesvaleFun",
       "locale": {
         "fr": "Horizon de Julesvale"
-      }
+      },
+      "parrygg_slug": "julesvale-skyline"
     },
     "Metal Refinery": {
       "codename": "MetalFun",
@@ -5253,31 +5260,36 @@
       "codename": "ShipFun",
       "locale": {
         "fr": "\u00c9pave \u00e0 la D\u00e9rive"
-      }
+      },
+      "parrygg_slug": "sinking-shipwreck"
     },
     "Thunderous Tempest Peak": {
       "codename": "TempestFun",
       "locale": {
         "fr": "Pic de la Temp\u00eate Grondant"
-      }
+      },
+      "parrygg_slug": "thunderous-tempest-peak"
     },
     "Training Dojo": {
       "codename": "DojoFun",
       "locale": {
         "fr": "Dojo d'entrainement"
-      }
+      },
+      "parrygg_slug": "training-dojo"
     },
     "Treetop Bridge": {
       "codename": "ForestFun",
       "locale": {
         "fr": "Pont du Sommet des Arbres"
-      }
+      },
+      "parrygg_slug": "treetop-bridge"
     },
     "Wall Run": {
       "codename": "WallFun",
       "locale": {
         "fr": "Course Murale"
-      }
+      },
+      "parrygg_slug": "wall-run"
     },
     "Armada Flagship": {
       "codename": "ArmadaAlt",
@@ -5287,7 +5299,15 @@
       }
     },
     "Volcanic Throne Room": {
-      "codename": "Throne"
+      "codename": "Throne",
+      "parrygg_slug": "volcanic-throne-room"
+    },
+    "Rust Fields": {
+      "codename": "GraveyardDoubles",
+      "parrygg_slug": "rust-fields",
+      "locale": {
+        "fr": "Champs Rouillés"
+      }
     }
   },
   "preset_colors": [

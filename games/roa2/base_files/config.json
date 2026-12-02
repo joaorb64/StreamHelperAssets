@@ -5104,7 +5104,7 @@
     },
     "Forest Understory": {
       "codename": "ForestDoubles",
-      "parrygg_slug": "forest-understory",
+      "parrygg_slug": "forest-doubles",
       "locale": {
         "fr": "Sous-Bois"
       }
@@ -5303,7 +5303,11 @@
       "parrygg_slug": "volcanic-throne-room"
     },
     "Rust Fields": {
-      "codename": "GraveyardDoubles"
+      "codename": "GraveyardDoubles",
+      "parrygg_slug": "rust-fields",
+      "locale": {
+        "fr": "Champs Rouillés"
+      }
     }
   },
   "preset_colors": [

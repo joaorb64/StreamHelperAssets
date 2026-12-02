@@ -6152,13 +6152,13 @@
                 "files": {
                     "roa2.base_files.7z.001": {
                         "name": "roa2.base_files.7z.001",
-                        "size": 1132708
+                        "size": 1148295
                     }
                 },
                 "has_eyesight_data": false,
                 "has_stage_data": true,
                 "name": "Rivals of Aether II",
-                "version": "26.11.16.79015"
+                "version": "26.12.02.74794"
             },
             "costume": {
                 "credits": "Extracted from https://dragdown.wiki/wiki/Rivals_of_Aether_II",
@@ -6166,13 +6166,13 @@
                 "files": {
                     "roa2.costume.7z.001": {
                         "name": "roa2.costume.7z.001",
-                        "size": 407042028
+                        "size": 425062475
                     }
                 },
                 "has_eyesight_data": true,
                 "has_stage_data": false,
                 "name": "Costumes",
-                "version": "26.11.16.79015"
+                "version": "26.12.02.74794"
             },
             "css": {
                 "credits": "Icons ripped from https://dragdown.wiki/wiki/Rivals_of_Aether_II",
@@ -6208,13 +6208,13 @@
                 "files": {
                     "roa2.profile.7z.001": {
                         "name": "roa2.profile.7z.001",
-                        "size": 605722
+                        "size": 637281
                     }
                 },
                 "has_eyesight_data": false,
                 "has_stage_data": false,
                 "name": "Profiles",
-                "version": "26.08.20.81649"
+                "version": "26.12.02.74794"
             },
             "stage_bg": {
                 "credits": "",
@@ -6236,13 +6236,13 @@
                 "files": {
                     "roa2.stage_icon.7z.001": {
                         "name": "roa2.stage_icon.7z.001",
-                        "size": 166058289
+                        "size": 167443609
                     }
                 },
                 "has_eyesight_data": false,
                 "has_stage_data": false,
                 "name": "Stages",
-                "version": "26.07.31.49734"
+                "version": "26.12.02.74794"
             }
         },
         "name": "Rivals of Aether II"

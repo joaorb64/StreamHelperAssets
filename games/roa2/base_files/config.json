@@ -5093,7 +5093,7 @@
   "description": "Base config to use this game.",
   "name": "Rivals of Aether II",
   "smashgg_game_id": 53945,
-  "version": "26.12.02.74794",
+  "version": "26.12.02.75736",
   "stage_to_codename": {
     "Aetherian Forest": {
       "codename": "AetherianForest",
@@ -5306,7 +5306,7 @@
       "codename": "GraveyardDoubles",
       "parrygg_slug": "rust-fields",
       "locale": {
-        "fr": "Champs Rouillés"
+        "fr": "Champs Rouill\u00e9s"
       }
     }
   },

@@ -7,10 +7,10 @@
     "stage_icon"
   ],
   "credits": "",
-  "version": "26.12.02.74794",
+  "version": "26.12.02.75736",
   "average_size": {
-    "x": 3125.5333333333333,
-    "y": 1719.3666666666666
+    "x": 3086.6451612903224,
+    "y": 1698.741935483871
   },
   "image_sizes": {
     "AetherianForest": {
@@ -89,6 +89,12 @@
       "null": {
         "x": 5504,
         "y": 3096
+      }
+    },
+    "GraveyardDoubles": {
+      "null": {
+        "x": 1920,
+        "y": 1080
       }
     },
     "HarborFun": {

@@ -1,0 +1,10 @@
+{
+  "name": "Control Mode Icons",
+  "version": "26.07.25.12547",
+  "description": "Control Mode icons\ne.g. Classic, Nexus\nRequires TSH 5.92 or higher to be used",
+  "prefix": "icon_",
+  "postfix": "",
+  "type": [
+    "variant_icon"
+  ]
+}

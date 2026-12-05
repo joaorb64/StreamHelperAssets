@@ -288,5 +288,13 @@
       "name": "\uae38\ud2f0\uae30\uc5b4: \uc2a4\ud2b8\ub77c\uc774\ube0c"
     }
   },
-  "igdb_game_id": "guilty-gear-strive"
+  "igdb_game_id": "guilty-gear-strive",
+  "variant_to_codename": {
+    "Classic": {
+      "codename": "variant_c"
+    },
+    "Nexus": {
+      "codename": "variant_m"
+    }
+  }
 }

@@ -1948,13 +1948,13 @@
                 "files": {
                     "ggst.base_files.7z.001": {
                         "name": "ggst.base_files.7z.001",
-                        "size": 1788838
+                        "size": 1791808
                     }
                 },
                 "has_eyesight_data": false,
                 "has_stage_data": false,
                 "name": "Guilty Gear -STRIVE-",
-                "version": "26.09.16.76047"
+                "version": "26.12.05.36356"
             },
             "chibi": {
                 "credits": "\u00a9 ARC SYSTEM WORKS\n\nGuilty Gear -Strive- Official Site: https://www.guiltygear.com/ggst/en/\nGuilty Gear -Strive- Fan Kit: https://www.guiltygear.com/ggst/en/fankit/\nThe rights to the data included within are held by Arc System Works.",
@@ -1983,6 +1983,20 @@
                 "has_stage_data": false,
                 "name": "Renders",
                 "version": "26.10.29.36023"
+            },
+            "variant_icon": {
+                "credits": null,
+                "description": "Control Mode icons\ne.g. Classic, Nexus\nRequires TSH 5.92 or higher to be used",
+                "files": {
+                    "ggst.variant_icon.7z.001": {
+                        "name": "ggst.variant_icon.7z.001",
+                        "size": 12428
+                    }
+                },
+                "has_eyesight_data": false,
+                "has_stage_data": false,
+                "name": "Control Mode Icons",
+                "version": "26.12.05.36356"
             }
         },
         "name": "Guilty Gear -STRIVE-"

@@ -578,8 +578,7 @@ Game has no characters in startgg...? Or do we have a wrong game id?
 
 ## Rivals of Aether II
 - Character [Mina]: Character name [Mina] doesn't exist in StartGG
-- Character [Burnette]: Character name [Burnette] doesn't exist in StartGG
-### Coverage: (18/18)
+### Coverage: (19/19)
 
 ## Rushdown Revolt
 ### Coverage: (12/12)

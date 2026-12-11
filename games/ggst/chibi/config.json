@@ -7,7 +7,7 @@
     "chibi"
   ],
   "credits": "\u00a9 ARC SYSTEM WORKS\n\nGuilty Gear -Strive- Official Site: https://www.guiltygear.com/ggst/en/\nGuilty Gear -Strive- Fan Kit: https://www.guiltygear.com/ggst/en/fankit/\nThe rights to the data included within are held by Arc System Works.",
-  "version": "26.10.29.36023",
+  "version": "26.12.11.66020",
   "eyesights": {
     "Anji": {
       "0": {
@@ -227,8 +227,8 @@
     "r"
   ],
   "average_size": {
-    "x": 1066.647058882353,
-    "y": 1140.5882353529412
+    "x": 1070.4571429142857,
+    "y": 1142.285714342857
   },
   "rescaling_factor": {
     "Unika": {
@@ -387,6 +387,12 @@
       "0": {
         "x": 1139,
         "y": 1150
+      }
+    },
+    "Ragna": {
+      "0": {
+        "x": 1200,
+        "y": 1200
       }
     },
     "Ramlethal": {

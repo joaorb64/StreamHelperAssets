@@ -7,7 +7,7 @@
     "full"
   ],
   "credits": "\u00a9 ARC SYSTEM WORKS\n\nGuilty Gear -Strive- Official Site: https://www.guiltygear.com/ggst/en/\nGuilty Gear -Strive- Fan Kit: https://www.guiltygear.com/ggst/en/fankit/\nThe rights to the data included within are held by Arc System Works.",
-  "version": "26.10.29.36023",
+  "version": "26.12.11.66020",
   "eyesights": {
     "Anji": {
       "0": {
@@ -227,7 +227,7 @@
     "r"
   ],
   "average_size": {
-    "x": 1334.128060771658,
+    "x": 1341.7244018924675,
     "y": 1600.0
   },
   "image_sizes": {
@@ -379,6 +379,12 @@
       "0": {
         "x": 1424,
         "y": 1579
+      }
+    },
+    "Ragna": {
+      "0": {
+        "x": 1600,
+        "y": 1600
       }
     },
     "Ramlethal": {

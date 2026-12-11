@@ -192,6 +192,7 @@ Game has no characters in startgg...? Or do we have a wrong game id?
 ### Coverage: (40/41)
 
 ## Guilty Gear -STRIVE-
+- Character [Ragna the Bloodedge]: Character name [Ragna] doesn't exist in StartGG
 - Character [Random] not assigned in TSH!
 ### Coverage: (34/35)
 

@@ -1609,13 +1609,13 @@
                 "files": {
                     "ffcotw.base_files.7z.001": {
                         "name": "ffcotw.base_files.7z.001",
-                        "size": 7807236
+                        "size": 8012906
                     }
                 },
                 "has_eyesight_data": false,
                 "has_stage_data": false,
                 "name": "Fatal Fury: City of the Wolves",
-                "version": "26.11.12.82624"
+                "version": "26.12.11.66020"
             },
             "full": {
                 "credits": "Ripped from https://www.snk-corp.co.jp/us/games/fatalfury-cotw/characters/",
@@ -1623,13 +1623,13 @@
                 "files": {
                     "ffcotw.full.7z.001": {
                         "name": "ffcotw.full.7z.001",
-                        "size": 47669285
+                        "size": 49348147
                     }
                 },
                 "has_eyesight_data": true,
                 "has_stage_data": false,
                 "name": "Renders",
-                "version": "26.11.12.82624"
+                "version": "26.12.11.66020"
             },
             "variant_icon": {
                 "credits": null,
@@ -1948,13 +1948,13 @@
                 "files": {
                     "ggst.base_files.7z.001": {
                         "name": "ggst.base_files.7z.001",
-                        "size": 1791808
+                        "size": 1791852
                     }
                 },
                 "has_eyesight_data": false,
                 "has_stage_data": false,
                 "name": "Guilty Gear -STRIVE-",
-                "version": "26.12.05.36356"
+                "version": "26.12.11.66020"
             },
             "chibi": {
                 "credits": "\u00a9 ARC SYSTEM WORKS\n\nGuilty Gear -Strive- Official Site: https://www.guiltygear.com/ggst/en/\nGuilty Gear -Strive- Fan Kit: https://www.guiltygear.com/ggst/en/fankit/\nThe rights to the data included within are held by Arc System Works.",
@@ -1962,13 +1962,13 @@
                 "files": {
                     "ggst.chibi.7z.001": {
                         "name": "ggst.chibi.7z.001",
-                        "size": 18104649
+                        "size": 18572866
                     }
                 },
                 "has_eyesight_data": true,
                 "has_stage_data": false,
                 "name": "Chibi characters",
-                "version": "26.10.29.36023"
+                "version": "26.12.11.66020"
             },
             "full": {
                 "credits": "\u00a9 ARC SYSTEM WORKS\n\nGuilty Gear -Strive- Official Site: https://www.guiltygear.com/ggst/en/\nGuilty Gear -Strive- Fan Kit: https://www.guiltygear.com/ggst/en/fankit/\nThe rights to the data included within are held by Arc System Works.",
@@ -1976,13 +1976,13 @@
                 "files": {
                     "ggst.full.7z.001": {
                         "name": "ggst.full.7z.001",
-                        "size": 33038901
+                        "size": 33873089
                     }
                 },
                 "has_eyesight_data": true,
                 "has_stage_data": false,
                 "name": "Renders",
-                "version": "26.10.29.36023"
+                "version": "26.12.11.66020"
             },
             "variant_icon": {
                 "credits": null,
@@ -6791,13 +6791,13 @@
                 "files": {
                     "sf6.full.7z.001": {
                         "name": "sf6.full.7z.001",
-                        "size": 47944989
+                        "size": 48289611
                     }
                 },
                 "has_eyesight_data": true,
                 "has_stage_data": false,
                 "name": "Renders",
-                "version": "26.09.10.41179"
+                "version": "26.12.11.66020"
             },
             "kangyaku": {
                 "credits": null,
@@ -6833,13 +6833,13 @@
                 "files": {
                     "sf6.stat.7z.001": {
                         "name": "sf6.stat.7z.001",
-                        "size": 1204581
+                        "size": 1235879
                     }
                 },
                 "has_eyesight_data": true,
                 "has_stage_data": false,
                 "name": "Stat assets",
-                "version": "26.09.10.41179"
+                "version": "26.12.11.66020"
             },
             "variant_icon": {
                 "credits": null,
@@ -6931,13 +6931,13 @@
                 "files": {
                     "sf6.website.7z.001": {
                         "name": "sf6.website.7z.001",
-                        "size": 6981703
+                        "size": 7120103
                     }
                 },
                 "has_eyesight_data": false,
                 "has_stage_data": false,
                 "name": "Website",
-                "version": "26.09.10.41179"
+                "version": "26.12.11.66020"
             }
         },
         "name": "Street Fighter 6"

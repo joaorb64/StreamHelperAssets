@@ -1,6 +1,6 @@
 {
   "average_size": {
-    "x": 1338.2727272727273,
+    "x": 1338.25,
     "y": 1079.0
   },
   "credits": "Assets ripped from https://www.marvelrivals.com/heroes/index.html",
@@ -422,6 +422,12 @@
         "y": 1079
       }
     },
+    "Dracula": {
+      "0": {
+        "x": 1337,
+        "y": 1079
+      }
+    },
     "Elsa": {
       "0": {
         "x": 1337,
@@ -687,5 +693,5 @@
     "r",
     "d"
   ],
-  "version": "26.11.27.45741"
+  "version": "26.12.11.66299"
 }

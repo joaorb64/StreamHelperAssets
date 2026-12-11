@@ -7,10 +7,10 @@
     "background"
   ],
   "credits": "Assets ripped from https://www.marvelrivals.com/heroes/index.html",
-  "version": "26.11.27.45741",
+  "version": "26.12.11.66299",
   "average_size": {
-    "x": 1918.418181818182,
-    "y": 1045.8545454545454
+    "x": 1918.392857142857,
+    "y": 1045.8214285714287
   },
   "image_sizes": {
     "AdamWarlock": {
@@ -88,6 +88,12 @@
     "DoctorStrange": {
       "0": {
         "x": 1920,
+        "y": 1044
+      }
+    },
+    "Dracula": {
+      "0": {
+        "x": 1917,
         "y": 1044
       }
     },

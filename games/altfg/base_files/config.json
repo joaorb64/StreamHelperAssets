@@ -211,7 +211,19 @@
     },
     "Tagah": {
       "codename": "Tagah",
-      "smashgg_name": "Tagah"
+      "smashgg_name": "Tagah",
+      "skin_name": {
+        "0": {
+          "name": "The Denied"
+        },
+        "1": {
+          "name": "Sonam"
+        },
+        "2": {
+          "name": "Ancient Bison"
+        }
+      },
+      "parrygg_slug": "tagah"
     }
   },
   "credits": "Assets ripped by Cherry (Bluesky: @cherrynasb.com)",

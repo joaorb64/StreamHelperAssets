@@ -28,7 +28,7 @@ for character_name in main_config["character_to_codename"].keys():
         if os.path.isfile(image_filename):
             image = Image.open(image_filename, "r").convert("RGBA")
             height = image.height
-            rescaling_factor[codename][str(i)] = 150.0/height
+            rescaling_factor[codename][str(i)] = 141.0/height
             print(codename, rescaling_factor[codename][str(i)])
         else:
             print(f"Could not find {image_filename}")
@@ -37,7 +37,7 @@ for character_name in main_config["character_to_codename"].keys():
         if os.path.isfile(image_filename):
             image = Image.open(image_filename, "r").convert("RGBA")
             height = image.height
-            support_rescaling_factor[codename][str(i)] = 250.0/height
+            support_rescaling_factor[codename][str(i)] = 399.0/height
             print(codename, support_rescaling_factor[codename][str(i)])
         else:
             print(f"Could not find {image_filename}")

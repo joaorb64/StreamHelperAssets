@@ -1,6 +1,6 @@
 {
   "average_size": {
-    "x": 398.0,
+    "x": 398.02729528535986,
     "y": 699.0
   },
   "credits": "Assets ripped from Avatar Wiki (https://breezewiki.com/avatar/wiki/Avatar_Legends:_The_Fighting_Game/Aang)",
@@ -140,6 +140,12 @@
         "y": 699
       }
     },
+    "Tagah": {
+      "0": {
+        "x": 530,
+        "y": 930
+      }
+    },
     "Toph": {
       "0": {
         "x": 398,
@@ -210,5 +216,5 @@
   "type": [
     "full"
   ],
-  "version": "26.09.15.66702"
+  "version": "26.12.22.75123"
 }

@@ -7483,13 +7483,13 @@
                 "files": {
                     "ssb64.artwork.7z.001": {
                         "name": "ssb64.artwork.7z.001",
-                        "size": 489475850
+                        "size": 506295185
                     }
                 },
                 "has_eyesight_data": true,
                 "has_stage_data": false,
                 "name": "Artwork",
-                "version": "26.10.29.36023"
+                "version": "26.12.26.37815"
             },
             "base_files": {
                 "credits": "Breton Pok\u00e9mon names by Anthony Gu\u00e9choum (Extracted from https://web.archive.org/web/20240720193925/http://brezhonadur.com/pokedex.php)",
@@ -7497,13 +7497,13 @@
                 "files": {
                     "ssb64.base_files.7z.001": {
                         "name": "ssb64.base_files.7z.001",
-                        "size": 383075
+                        "size": 384418
                     }
                 },
                 "has_eyesight_data": false,
                 "has_stage_data": true,
                 "name": "Super Smash Bros.",
-                "version": "26.07.31.49734"
+                "version": "26.12.26.37815"
             },
             "full": {
                 "credits": "@joao_shino for all crops",
@@ -7511,13 +7511,13 @@
                 "files": {
                     "ssb64.full.7z.001": {
                         "name": "ssb64.full.7z.001",
-                        "size": 137721786
+                        "size": 153860831
                     }
                 },
                 "has_eyesight_data": true,
                 "has_stage_data": false,
                 "name": "VS screen renders",
-                "version": "26.07.31.49734"
+                "version": "26.12.26.37815"
             },
             "portrait": {
                 "credits": null,
@@ -7525,13 +7525,13 @@
                 "files": {
                     "ssb64.portrait.7z.001": {
                         "name": "ssb64.portrait.7z.001",
-                        "size": 72590
+                        "size": 72309
                     }
                 },
                 "has_eyesight_data": false,
                 "has_stage_data": false,
                 "name": "Portraits",
-                "version": "26.07.31.49734"
+                "version": "26.12.26.37815"
             },
             "stage_icon": {
                 "credits": null,
@@ -7539,13 +7539,13 @@
                 "files": {
                     "ssb64.stage_icon.7z.001": {
                         "name": "ssb64.stage_icon.7z.001",
-                        "size": 27683342
+                        "size": 28073823
                     }
                 },
                 "has_eyesight_data": false,
                 "has_stage_data": false,
                 "name": "Stage Icons",
-                "version": "26.07.24.77051"
+                "version": "26.12.26.37815"
             }
         },
         "name": "Super Smash Bros."

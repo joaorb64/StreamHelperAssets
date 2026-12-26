@@ -676,7 +676,7 @@
     "Giant Donkey Kong": {
       "smashgg_name": "Giant Donkey Kong",
       "parrygg_slug": "giant-donkey-kong",
-      "codename": "giant_donkey_kong",
+      "codename": "giant_dk",
       "locale": {},
       "modded": true,
       "igdb_playable_list": [
@@ -756,7 +756,7 @@
     "Banjo & Kazooie": {
       "smashgg_name": "Banjo & Kazooie",
       "parrygg_slug": "banjo",
-      "codename": "banjo",
+      "codename": "banjo_and_kazooie",
       "locale": {
         "ja": "\u30d0\u30f3\u30b8\u30e7\u30fc&\u30ab\u30ba\u30fc\u30a4",
         "en_GB": "Banjo & Kazooie",
@@ -894,7 +894,7 @@
     "Lanky Kong": {
       "smashgg_name": "Lanky Kong",
       "parrygg_slug": "lanky",
-      "codename": "lanky",
+      "codename": "lanky_kong",
       "modded": true,
       "locale": {
         "ja": "\u30e9\u30f3\u30ad\u30fc\u30b3\u30f3\u30b0",
@@ -1037,7 +1037,7 @@
       ]
     },
     "Cool Cool Mountain SR": {
-      "codename": "cool_cool_mountain_remix",
+      "codename": "cool_cool_mountain_sr",
       "parrygg_slug": "cool-cool-mountain-remix",
       "modded": true,
       "igdb_playable_list": [
@@ -1133,7 +1133,7 @@
       ]
     },
     "Reverse Castle": {
-      "codename": "draculas_castle_remix",
+      "codename": "reverse_castle",
       "parrygg_slug": "draculas-castle-remix",
       "modded": true,
       "igdb_playable_list": [
@@ -1188,7 +1188,7 @@
       ]
     },
     "Winter Dream Land": {
-      "codename": "dream_land_dl",
+      "codename": "winter_dream_land",
       "parrygg_slug": "dream-land-dl",
       "modded": true,
       "igdb_playable_list": [
@@ -1204,7 +1204,7 @@
       ]
     },
     "Dream Greens": {
-      "codename": "dream_land_remix",
+      "codename": "dream_greens",
       "parrygg_slug": "dream-land-remix",
       "modded": true,
       "igdb_playable_list": [
@@ -1260,7 +1260,7 @@
       ]
     },
     "Final Tentination": {
-      "codename": "final_destination_remix",
+      "codename": "final_tentination",
       "parrygg_slug": "final-destination-remix",
       "modded": true,
       "igdb_playable_list": [
@@ -1428,7 +1428,7 @@
       ]
     },
     "Autumn How to Play": {
-      "codename": "how_to_play_remix",
+      "codename": "autumn_how_to_play",
       "parrygg_slug": "how-to-play-remix",
       "modded": true,
       "igdb_playable_list": [
@@ -1459,7 +1459,7 @@
       ]
     },
     "Hyrule Castle SR": {
-      "codename": "hyrule_castle_remix",
+      "codename": "hyrule_castle_sr",
       "parrygg_slug": "hyrule-castle-remix",
       "modded": true,
       "igdb_playable_list": [
@@ -1586,7 +1586,7 @@
       ]
     },
     "Mushroom Kingdom SR": {
-      "codename": "mushroom_kingdom_remix",
+      "codename": "mushroom_kingdom_sr",
       "parrygg_slug": "mushroom-kingdom-remix",
       "modded": true,
       "igdb_playable_list": [
@@ -1705,7 +1705,7 @@
       ]
     },
     "LMAO Castle": {
-      "codename": "peachs_castle_remix",
+      "codename": "lmao_castle",
       "parrygg_slug": "peachs-castle-remix",
       "modded": true,
       "igdb_playable_list": [
@@ -1869,7 +1869,7 @@
       ]
     },
     "Sector Z SR": {
-      "codename": "sector_z_remix",
+      "codename": "sector_z_sr",
       "parrygg_slug": "sector-z-remix",
       "modded": true,
       "igdb_playable_list": [
@@ -2013,7 +2013,7 @@
       ]
     },
     "World 1-1": {
-      "codename": "world_1-1",
+      "codename": "world_1_1",
       "parrygg_slug": "world-1-1",
       "modded": true,
       "igdb_playable_list": [
@@ -2052,7 +2052,7 @@
       ]
     },
     "Mini Yoshi's Island": {
-      "codename": "yoshis_island_remix",
+      "codename": "mini_yoshis_island",
       "parrygg_slug": "yoshis-island-remix",
       "modded": true,
       "igdb_playable_list": [

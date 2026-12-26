@@ -1,6 +1,6 @@
 {
   "name": "Stage Icons",
-  "version": "26.07.24.77051",
+  "version": "26.12.26.37815",
   "description": "Stage icons using the 3d dioramas from the Stage Select Screen",
   "prefix": "",
   "postfix": "",
@@ -223,12 +223,6 @@
       }
     },
     "dream_land_beta_dl": {
-      "null": {
-        "x": 495,
-        "y": 368
-      }
-    },
-    "winter_dream_land": {
       "null": {
         "x": 495,
         "y": 368
@@ -841,6 +835,12 @@
       }
     },
     "windy": {
+      "null": {
+        "x": 495,
+        "y": 368
+      }
+    },
+    "winter_dream_land": {
       "null": {
         "x": 495,
         "y": 368

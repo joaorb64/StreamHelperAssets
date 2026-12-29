@@ -245,6 +245,12 @@
         "name": "Art of Fighting 3: The Path of the Warrior"
     },
     "arms": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_rmx.png",
+                "name": "ARMS Remix"
+            }
+        ],
         "assets": {
             "badge": {
                 "credits": null,
@@ -466,6 +472,12 @@
         "name": "Advance Wars 2: Black Hole Rising"
     },
     "awds": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_awbw.png",
+                "name": "Advance Wars By Web"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "Strum icon from Advance Wars 2: Black Hole Rising",
@@ -744,6 +756,16 @@
         "name": "Brawlout"
     },
     "breakers": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_og.png",
+                "name": "Breakers"
+            },
+            {
+                "logo_path": null,
+                "name": "Breakers Revenge Chicago"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "",
@@ -904,6 +926,12 @@
         "name": "Battle Craze!!"
     },
     "cvs2": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_eo.png",
+                "name": "Capcom VS SNK 2 EO"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "",
@@ -1305,6 +1333,12 @@
         "name": "Dead or Alive 5: Last Round"
     },
     "doa6": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_lr.png",
+                "name": "Dead or Alive 6: Last Round"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "",
@@ -1555,6 +1589,12 @@
         "name": "E's Laf++"
     },
     "fexl": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_alt1.png",
+                "name": "Fighting EX Layer: Another Dash"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "",
@@ -2619,6 +2659,12 @@
         "name": "Kirby Air Riders"
     },
     "karnov": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_revo.png",
+                "name": "Karnov\u2019s Revenge Revolution"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "",
@@ -2798,6 +2844,12 @@
         "name": "Kizuna Encounter: Super Tag Battle"
     },
     "klkif": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_rmx.png",
+                "name": "Kill la Kill IF - Restitched"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "",
@@ -3768,6 +3820,12 @@
         "name": "Mario Kart 64"
     },
     "mk8dx": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_wiiu.png",
+                "name": "Mario Kart 8"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "",
@@ -3862,6 +3920,16 @@
         "name": "Mario Kart: Double Dash!!"
     },
     "mkwii": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_ctgp.png",
+                "name": "CTGP Revolution"
+            },
+            {
+                "logo_path": "logo_retro.png",
+                "name": "Mario Kart: Retro Rewind"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "",
@@ -4492,6 +4560,12 @@
         "name": "Marvel VS Capcom 2: New Age of Heroes"
     },
     "mvci": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_old.png",
+                "name": "Marvel vs. Capcom: Infinite"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "",
@@ -4972,6 +5046,12 @@
         "name": "New Super Mario Bros."
     },
     "opxdbz": {
+        "alternate_versions": [
+            {
+                "logo_path": null,
+                "name": "Dragon Ball Z: Extreme Butoden / One Piece: Great Pirate Colosseum"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "",
@@ -5382,6 +5462,24 @@
         "name": "Project Justice"
     },
     "pkmn": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_sv.png",
+                "name": "Pok\u00e9mon Scarlet & Violet"
+            },
+            {
+                "logo_path": "logo_showdown.png",
+                "name": "Pok\u00e9mon Showdown"
+            },
+            {
+                "logo_path": "logo_br.png",
+                "name": "Pok\u00e9mon Battle Revolution"
+            },
+            {
+                "logo_path": "logo_champ.png",
+                "name": "Pok\u00e9mon Champions"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "Breton Pok\u00e9mon names by Anthony Gu\u00e9choum (Extracted from https://web.archive.org/web/20240720193925/http://brezhonadur.com/pokedex.php)\nPixel art used in box menus from Generation 3 to Generation 8\nArclart for the Pok\u00e9mon Legends: Arceus icons\nEzerart for the Pok\u00e9mon Scarlet & Violet & Pok\u00e9mon Legends: Z-A icons\ntoxicoke for the Mega Dimension icons\nMathias Wolfbrok for the Pichu-1 sprite edit",
@@ -5462,6 +5560,12 @@
         "name": "Super Gem Fighter: Mini Mix"
     },
     "pokkendx": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_wiiu.png",
+                "name": "Pokk\u00e9n Tournament"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "Icons ripped from Pok\u00e9mon Sun & Moon and Pok\u00e9mon Omega Ruby & Alpha Sapphire\nCustom Shadow Mewtwo icon by @MathiasWolfbrok\nBreton Pok\u00e9mon names by Anthony Gu\u00e9choum (Extracted from https://web.archive.org/web/20240720193925/http://brezhonadur.com/pokedex.php)",
@@ -6465,6 +6569,12 @@
         "name": "Samurai Shodown VI"
     },
     "sc2": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_hd.png",
+                "name": "SoulCalibur II HD Online"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "",
@@ -6943,6 +7053,12 @@
         "name": "Street Fighter 6"
     },
     "sfalpha2": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_gold.png",
+                "name": "Street Fighter Alpha 2 Gold"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "",
@@ -6962,6 +7078,20 @@
         "name": "Street Fighter Alpha 2"
     },
     "sfalpha3": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_upper.png",
+                "name": "Street Fighter Alpha 3\u2191"
+            },
+            {
+                "logo_path": "logo_max.png",
+                "name": "Street Fighter Alpha 3 MAX"
+            },
+            {
+                "logo_path": "logo_hyper.png",
+                "name": "Hyper Street Fighter Alpha"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "",
@@ -7476,6 +7606,12 @@
         "name": "Splatoon 3"
     },
     "ssb64": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_rmx.png",
+                "name": "Smash Remix"
+            }
+        ],
         "assets": {
             "artwork": {
                 "credits": "Original characters: www.mariowiki.com. Remix arts by @sopebockz, @Retro64, @thequickslash. Resizing by joao_shino.",
@@ -7507,17 +7643,17 @@
             },
             "full": {
                 "credits": "@joao_shino for all crops",
-                "description": "1P mode pose renders, all costumes, at their in-game relative sizes",
+                "description": "1P mode pose renders, all costumes",
                 "files": {
                     "ssb64.full.7z.001": {
                         "name": "ssb64.full.7z.001",
-                        "size": 87564241
+                        "size": 125271031
                     }
                 },
                 "has_eyesight_data": true,
                 "has_stage_data": false,
                 "name": "3D renders",
-                "version": "26.12.29.38974"
+                "version": "26.12.29.65947"
             },
             "portrait": {
                 "credits": null,
@@ -7654,6 +7790,12 @@
         "name": "Super Smash Bros. Brawl"
     },
     "ssbm": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_akaneia.png",
+                "name": "Super Smash Bros. Melee: The Akaneia Build"
+            }
+        ],
         "assets": {
             "CSProject_AltFull": {
                 "credits": "Render captures courtesy of the Melee CSProject team: Efisio, Cjag, Cahalan, Radzo73.",
@@ -7757,6 +7899,12 @@
         "name": "Super Smash Bros. Melee"
     },
     "ssbu": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_hdr.png",
+                "name": "HewDraw Remix"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "Breton Pok\u00e9mon names by Anthony Gu\u00e9choum (Extracted from https://web.archive.org/web/20240720193925/http://brezhonadur.com/pokedex.php)",
@@ -7878,6 +8026,12 @@
         "name": "Super Smash Bros. Ultimate"
     },
     "ssbwiiu": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_3ds.png",
+                "name": "Super Smash Bros. for Nintendo 3DS"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "Breton Pok\u00e9mon names by Anthony Gu\u00e9choum (Extracted from https://web.archive.org/web/20240720193925/http://brezhonadur.com/pokedex.php)",
@@ -7972,6 +8126,24 @@
         "name": "Super Smash Flash 2"
     },
     "ssf2x": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_hyper.png",
+                "name": "Hyper Street Fighter II: The Anniversary Edition"
+            },
+            {
+                "logo_path": "logo_revival.png",
+                "name": "Super Street Fighter II Turbo Revival"
+            },
+            {
+                "logo_path": "logo_hd.png",
+                "name": "Super Street Fighter II Turbo: HD Remix"
+            },
+            {
+                "logo_path": "logo_newlegacy.png",
+                "name": "Super Street Fighter II Turbo: New Legacy"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "Portraits ripped by @ADHD2I",
@@ -8259,6 +8431,12 @@
         "name": "Tekken 3"
     },
     "tekken5dr": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_vanilla.png",
+                "name": "Tekken 5"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "Icons ripped from https://tekken.fandom.com/wiki/Tekken_5:_Dark_Resurrection",
@@ -8796,6 +8974,12 @@
         "name": "Tatsunoko vs Capcom: Ultimate All Stars"
     },
     "umvc3": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_community.png",
+                "name": "Ultimate Marvel vs. Capcom 3: Community Edition"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "",
@@ -8942,6 +9126,24 @@
         "name": "Ultra Street Fighter II: The Final Challengers"
     },
     "usfiv": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_vanilla.png",
+                "name": "Street Fighter IV"
+            },
+            {
+                "logo_path": "logo_super.png",
+                "name": "Super Street Fighter IV"
+            },
+            {
+                "logo_path": "logo_arcade.png",
+                "name": "Super Street Fighter IV: Arcade Edition"
+            },
+            {
+                "logo_path": "logo_3d.png",
+                "name": "Super Street Fighter IV: 3D Edition"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "",
@@ -9027,6 +9229,16 @@
         "name": "Virtua Fighter 4: Final Tuned"
     },
     "vf5us": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_ps4.png",
+                "name": "Virtua Fighter 5 Ultimate Showdown"
+            },
+            {
+                "logo_path": "logo_final.png",
+                "name": "Virtua Fighter 5 Final Showdown"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "",
@@ -9126,6 +9338,16 @@
         "name": "Night Warriors: Darkstalkers' Revenge"
     },
     "vsav": {
+        "alternate_versions": [
+            {
+                "logo_path": "logo_hyper.png",
+                "name": "Vampire Chronicle For Matching Service"
+            },
+            {
+                "logo_path": "logo_ps1.png",
+                "name": "Darkstalkers 3"
+            }
+        ],
         "assets": {
             "base_files": {
                 "credits": "",

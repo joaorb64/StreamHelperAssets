@@ -15,16 +15,17 @@ export default function AssetPack(props) {
   const [characterData, setCharacterData] = useState({});
   const [error, setError] = useState(null);
   const [search, setSearch] = useState("");
-  const [searchParams] = useSearchParams();
-  // A link to a modded version of the game asks for its content
-  const askedForModded = searchParams.get("modded") === "1" ? true : null;
+  const [searchParams, setSearchParams] = useSearchParams();
   const [skinSelection, setSkinSelection] = useState({});
-  // null until the visitor chooses: then the game's own default applies
-  const [showModded, setShowModded] = useState(askedForModded);
 
-  useEffect(() => {
-    setShowModded(askedForModded);
-  }, [game, askedForModded]);
+  // The modded content choice lives in the address, so it carries over to the
+  // game's other packs. Links to a modded version of the game set it too.
+  // null until chosen: then the game's own default applies
+  const modded = searchParams.get("modded");
+  const showModded = modded === null ? null : modded === "1";
+  const setShowModded = (show) =>
+    setSearchParams({ modded: show ? "1" : "0" }, { replace: true });
+  const query = modded === null ? "" : `?modded=${modded}`;
 
   useEffect(() => {
     // Don't pair the previous pack's config with the new pack's files
@@ -216,7 +217,7 @@ export default function AssetPack(props) {
                       style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}
                     >
                       {Object.entries(game.assets).map((asset, j) => (
-                        <Link to={`/game/${id}/${asset[0]}`}>
+                        <Link to={`/game/${id}/${asset[0]}${query}`}>
                           <h5>
                             <span class="badge bg-primary">
                               {asset[0]}
@@ -280,7 +281,7 @@ export default function AssetPack(props) {
           {stagePacks.map(([name, info]) => (
             <Link
               key={name}
-              to={`/game/${game}/${name}`}
+              to={`/game/${game}/${name}${query}`}
               className={
                 "btn btn-outline-primary" + (name === pack ? " active" : "")
               }

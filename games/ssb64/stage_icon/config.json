@@ -1,6 +1,6 @@
 {
   "name": "Stage renders",
-  "version": "26.12.26.37815",
+  "version": "26.12.29.38974",
   "description": "Stages as on the Stage Select screen, over their background",
   "prefix": "",
   "postfix": "",
@@ -8,8 +8,8 @@
     "stage_icon"
   ],
   "average_size": {
-    "x": 960.0,
-    "y": 720.0
+    "x": 956.7931034482758,
+    "y": 717.5724137931035
   },
   "image_sizes": {
     "autumn_how_to_play": {
@@ -670,6 +670,12 @@
       "null": {
         "x": 960,
         "y": 720
+      }
+    },
+    "random": {
+      "null": {
+        "x": 495,
+        "y": 368
       }
     },
     "reverse_castle": {

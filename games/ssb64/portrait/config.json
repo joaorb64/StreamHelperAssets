@@ -3,7 +3,7 @@
   "description": "Character select screen portraits without the background",
   "prefix": "",
   "postfix": "",
-  "version": "26.12.26.37815",
+  "version": "26.12.29.38974",
   "average_size": {
     "x": 28.0,
     "y": 28.0
@@ -214,6 +214,12 @@
       }
     },
     "pikachu": {
+      "null": {
+        "x": 28,
+        "y": 28
+      }
+    },
+    "random": {
       "null": {
         "x": 28,
         "y": 28

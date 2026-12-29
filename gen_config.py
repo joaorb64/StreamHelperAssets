@@ -97,6 +97,13 @@ def main():
                 "assets": {}
             }
 
+            # Mods and other editions sharing these packs, listed by the website
+            if gameConfig.get("alternate_versions"):
+                list_[game]["alternate_versions"] = [
+                    {"name": v.get("name"), "logo_path": v.get("logo_path")}
+                    for v in gameConfig["alternate_versions"]
+                ]
+
             assetDirs = sorted(
                 f for f in os.listdir(path) if os.path.isdir(path + f))
 

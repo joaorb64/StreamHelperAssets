@@ -1,0 +1,880 @@
+{
+  "name": "Stage renders (front)",
+  "description": "Stages through the game camera over their background",
+  "prefix": "",
+  "postfix": "",
+  "type": [
+    "stage_icon"
+  ],
+  "image_sizes": {
+    "autumn_how_to_play": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "battlefield": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "battlefield_dl": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "big_blue": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "big_boos_haunt": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "big_snowman": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "bowsers_keep": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "bowsers_stadium": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "casino_night_zone": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "castle_siege": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "congo_falls": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "congo_jungle": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "congo_jungle_dl": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "congo_jungle_omega": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "cool_cool_mountain": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "cool_cool_mountain_dl": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "cool_cool_mountain_sr": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "corneria": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "crateria": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "crateria_dl": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "datadyne_central": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "deku_tree": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "deku_tree_dl": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "delfino_plaza": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "dinosaur_land": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "discovery_falls": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "discovery_falls_remix": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "dr_mario": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "draculas_castle": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "dragon_king": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "dragon_king_remix": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "dream_greens": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "dream_land": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "dream_land_beta_1": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "dream_land_beta_2": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "dream_land_beta_dl": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "dream_land_omega": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "duel_zone": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "duel_zone_dl": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "edo_town": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "final_destination": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "final_destination_dl": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "final_tentination": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "first_destination": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "first_destination_remix": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "flat_zone": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "flat_zone_ii": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "fountain_of_dreams": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "frays_stage": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "frays_stage_night": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "frosty_village": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "future_frenzy": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "game_boy_land": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "ganons_tower": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "gerudo_valley": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "glacial_river": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "glacial_river_remix": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "goomba_road": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "great_bay": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "green_hill_zone": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "grim_reapers_cavern": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "gym_leader_castle": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "how_to_play": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "hyrule_castle": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "hyrule_castle_dl": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "hyrule_castle_omega": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "hyrule_castle_sr": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "hyrule_temple": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "jungle_japes": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "kitchen_island": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "lmao_castle": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "mad_monster_mansion": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "melrode": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "mementos": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "meta_crystal": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "meta_crystal_dl": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "meta_crystent": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "metallic_madness": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "mini_yoshis_island": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "mt_dedede": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "muda_kingdom": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "mushroom_kingdom": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "mushroom_kingdom_dl": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "mushroom_kingdom_omega": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "mushroom_kingdom_sr": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "mute_city": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "mute_city_dl": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "n64": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "n64_remix": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "n_sanity_beach": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "new_pork_city": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "norfair": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "norfair_remix": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "onett": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "peachs_castle": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "peachs_castle_beta": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "peachs_castle_dl": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "peachs_castle_ii": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "peachs_castle_omega": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "pigmask_fortress": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "pirate_land": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "planet_clancer": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "planet_zebes": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "planet_zebes_dl": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "planet_zebes_omega": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "poke_floats": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "pokemon_stadium": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "pokemon_stadium_2": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "raid_blue": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "rainbow_road": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "reverse_castle": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "rith_essa": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "saffron_city": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "saffron_city_dl": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "saffron_city_omega": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "scuttle_town": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "sector_z": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "sector_z_dl": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "sector_z_omega": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "sector_z_sr": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "showdown": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "smashketball": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "smashville": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "smashville_remix": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "snow_go": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "spawned_fear": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "spiral_mountain": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "subcon": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "tal_tal_heights": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "tal_tal_heights_remix": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "time_twister": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "toads_turnpike": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "tower_of_heaven": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "twilight_city": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "venom": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "warioware_inc": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "windy": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "winter_dream_land": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "world_1_1": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "yoshis_island": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "yoshis_island_dl": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "yoshis_island_ii": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "yoshis_island_omega": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    },
+    "yoshis_story": {
+      "null": {
+        "x": 960,
+        "y": 720
+      }
+    }
+  },
+  "average_size": {
+    "x": 960.0,
+    "y": 720.0
+  },
+  "version": "26.12.29"
+}

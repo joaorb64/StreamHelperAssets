@@ -16,10 +16,20 @@ export default function AssetPack(props) {
   const [characterData, setCharacterData] = useState({});
   const [gameFiles, setGameFiles] = useState([]);
   const [skinSelection, setSkinSelection] = useState({});
+  // null until the visitor chooses: then the game's own default applies
+  const [showModded, setShowModded] = useState(null);
+
+  useEffect(() => {
+    setShowModded(null);
+  }, [game]);
 
   useEffect(() => {
     console.log(game);
     console.log(pack);
+    // Don't pair the previous pack's config with the new pack's files
+    setAsset(null);
+    setBaseFiles(null);
+    setGameFiles([]);
     GetBaseFiles();
     GetAsset();
   }, [game, pack]);
@@ -55,6 +65,19 @@ export default function AssetPack(props) {
         console.error(error);
       });
   };
+
+  // Games can have several kinds of stage pictures: stage_icon, stage_front...
+  const isStagePack = (name) => name.startsWith("stage_");
+  const stagePacks = Object.entries(props.games?.[game]?.assets || {}).filter(
+    ([name]) => isStagePack(name),
+  );
+
+  const hasModded = Object.values(characterData).some((entry) => entry.modded);
+  const moddedShown = showModded ?? Boolean(baseFiles?.mods_active_default);
+  const alternateVersions = baseFiles?.alternate_versions || [];
+  const visibleEntries = Object.entries(characterData).filter(
+    ([, entry]) => moddedShown || !entry.modded,
+  );
 
   const getAssetKey = (assetFile) => {
     let key = "character_to_codename";
@@ -242,7 +265,7 @@ export default function AssetPack(props) {
                                   <FaEye />
                                 </>
                               ) : null}
-                              {asset[1].has_stage_data ? (
+                              {asset[0].startsWith("stage_") ? (
                                 <>
                                   {" "}
                                   <GiFloatingPlatforms />
@@ -291,6 +314,53 @@ export default function AssetPack(props) {
         </ListGroup>
       ) : null}
 
+      {isStagePack(pack) && stagePacks.length > 1 ? (
+        <div className="btn-group mb-3" style={{ flexWrap: "wrap" }}>
+          {stagePacks.map(([name, info]) => (
+            <Link
+              key={name}
+              to={`/game/${game}/${name}`}
+              className={
+                "btn btn-outline-primary" + (name === pack ? " active" : "")
+              }
+            >
+              {info.name || name}
+            </Link>
+          ))}
+        </div>
+      ) : null}
+
+      {alternateVersions.length > 0 || hasModded ? (
+        <div className="d-flex justify-content-center align-items-center flex-wrap gap-3 mb-3">
+          {alternateVersions.map((version) => (
+            <span key={version.name} className="d-flex align-items-center gap-2">
+              {version.logo_path ? (
+                <img
+                  src={`https://raw.githubusercontent.com/joaorb64/StreamHelperAssets/main/games/${game}/base_files/${version.logo_path}`}
+                  alt=""
+                  height={32}
+                />
+              ) : null}
+              Also covers {version.name}
+            </span>
+          ))}
+          {hasModded ? (
+            <div className="form-check form-switch">
+              <input
+                className="form-check-input"
+                type="checkbox"
+                id="modded-content"
+                checked={moddedShown}
+                onChange={(e) => setShowModded(e.target.checked)}
+              />
+              <label className="form-check-label" htmlFor="modded-content">
+                Modded content
+              </label>
+            </div>
+          ) : null}
+        </div>
+      ) : null}
+
       {asset && baseFiles && characterData ? (
         <div
           style={{
@@ -299,12 +369,17 @@ export default function AssetPack(props) {
             justifyContent: "center",
           }}
         >
-          {Object.entries(characterData).map(([codename, charData]) => (
+          {visibleEntries.map(([codename, charData]) => (
             <div class="card col-12 col-md-6 col-lg-4 col-xl-3">
               <div class="card-body">
                 {charData.name != null ? (
                   <>
-                    <h5 class="card-title">{charData.name}</h5>
+                    <h5 class="card-title">
+                      {charData.name}
+                      {charData.modded ? (
+                        <span className="badge bg-secondary ms-2">Modded</span>
+                      ) : null}
+                    </h5>
                     <h6 class="card-subtitle text-muted">
                       {charData.codename}
                     </h6>

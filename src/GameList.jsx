@@ -56,7 +56,7 @@ class GameList extends React.Component {
                               <FaEye />
                             </>
                           ) : null}
-                          {asset[1].has_stage_data ? (
+                          {asset[0].startsWith("stage_") ? (
                             <>
                               {" "}
                               <GiFloatingPlatforms />

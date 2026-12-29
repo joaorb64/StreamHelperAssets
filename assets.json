@@ -7497,27 +7497,27 @@
                 "files": {
                     "ssb64.base_files.7z.001": {
                         "name": "ssb64.base_files.7z.001",
-                        "size": 384418
+                        "size": 383643
                     }
                 },
                 "has_eyesight_data": false,
                 "has_stage_data": true,
                 "name": "Super Smash Bros.",
-                "version": "26.12.26.37815"
+                "version": "26.12.29.38974"
             },
             "full": {
                 "credits": "@joao_shino for all crops",
-                "description": "Classic Mode VS screen renders for player 1.\nContains all alts.",
+                "description": "1P mode pose renders, all costumes, at their in-game relative sizes",
                 "files": {
                     "ssb64.full.7z.001": {
                         "name": "ssb64.full.7z.001",
-                        "size": 153860831
+                        "size": 87564241
                     }
                 },
                 "has_eyesight_data": true,
                 "has_stage_data": false,
-                "name": "VS screen renders",
-                "version": "26.12.26.37815"
+                "name": "3D renders",
+                "version": "26.12.29.38974"
             },
             "portrait": {
                 "credits": null,
@@ -7525,27 +7525,41 @@
                 "files": {
                     "ssb64.portrait.7z.001": {
                         "name": "ssb64.portrait.7z.001",
-                        "size": 72309
+                        "size": 72308
                     }
                 },
                 "has_eyesight_data": false,
                 "has_stage_data": false,
                 "name": "Portraits",
-                "version": "26.12.26.37815"
+                "version": "26.12.29.38974"
             },
-            "stage_icon": {
+            "stage_front": {
                 "credits": null,
-                "description": "Stage icons using the 3d dioramas from the Stage Select Screen",
+                "description": "Stages through the game camera over their background",
                 "files": {
-                    "ssb64.stage_icon.7z.001": {
-                        "name": "ssb64.stage_icon.7z.001",
-                        "size": 28073823
+                    "ssb64.stage_front.7z.001": {
+                        "name": "ssb64.stage_front.7z.001",
+                        "size": 79876395
                     }
                 },
                 "has_eyesight_data": false,
                 "has_stage_data": false,
-                "name": "Stage Icons",
-                "version": "26.12.26.37815"
+                "name": "Stage renders (front)",
+                "version": "26.12.29.38974"
+            },
+            "stage_icon": {
+                "credits": null,
+                "description": "Stages as on the Stage Select screen, over their background",
+                "files": {
+                    "ssb64.stage_icon.7z.001": {
+                        "name": "ssb64.stage_icon.7z.001",
+                        "size": 78868815
+                    }
+                },
+                "has_eyesight_data": false,
+                "has_stage_data": false,
+                "name": "Stage renders",
+                "version": "26.12.29.38974"
             }
         },
         "name": "Super Smash Bros."

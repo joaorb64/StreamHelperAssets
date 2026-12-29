@@ -4,32 +4,34 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import { ListGroup } from "react-bootstrap";
 import { FaEye, FaDownload } from "react-icons/fa";
 import { GiFloatingPlatforms } from "react-icons/gi";
-import { Link, useParams } from "react-router-dom";
+import { Link, useParams, useSearchParams } from "react-router-dom";
+import Preview from "./Preview";
+import { matches } from "./search";
 
 export default function AssetPack(props) {
-  const [, updateState] = React.useState();
-  const forceUpdate = React.useCallback(() => updateState({}), []);
-
   const { game, pack } = useParams();
   const [baseFiles, setBaseFiles] = useState(null);
   const [asset, setAsset] = useState(null);
   const [characterData, setCharacterData] = useState({});
-  const [gameFiles, setGameFiles] = useState([]);
+  const [error, setError] = useState(null);
+  const [search, setSearch] = useState("");
+  const [searchParams] = useSearchParams();
+  // A link to a modded version of the game asks for its content
+  const askedForModded = searchParams.get("modded") === "1" ? true : null;
   const [skinSelection, setSkinSelection] = useState({});
   // null until the visitor chooses: then the game's own default applies
-  const [showModded, setShowModded] = useState(null);
+  const [showModded, setShowModded] = useState(askedForModded);
 
   useEffect(() => {
-    setShowModded(null);
-  }, [game]);
+    setShowModded(askedForModded);
+  }, [game, askedForModded]);
 
   useEffect(() => {
-    console.log(game);
-    console.log(pack);
     // Don't pair the previous pack's config with the new pack's files
     setAsset(null);
     setBaseFiles(null);
-    setGameFiles([]);
+    setError(null);
+    setSearch("");
     GetBaseFiles();
     GetAsset();
   }, [game, pack]);
@@ -45,7 +47,6 @@ export default function AssetPack(props) {
       .then((response) => response.json())
       .then((responseJson) => {
         setAsset(responseJson);
-        console.log(responseJson);
       })
       .catch((error) => {
         console.error(error);
@@ -59,7 +60,6 @@ export default function AssetPack(props) {
       .then((response) => response.json())
       .then((responseJson) => {
         setBaseFiles(responseJson);
-        console.log(responseJson);
       })
       .catch((error) => {
         console.error(error);
@@ -75,9 +75,15 @@ export default function AssetPack(props) {
   const hasModded = Object.values(characterData).some((entry) => entry.modded);
   const moddedShown = showModded ?? Boolean(baseFiles?.mods_active_default);
   const alternateVersions = baseFiles?.alternate_versions || [];
-  const visibleEntries = Object.entries(characterData).filter(
+  const foundEntries = Object.entries(characterData).filter(([codename, entry]) =>
+    matches(search, entry.name, codename),
+  );
+  const visibleEntries = foundEntries.filter(
     ([, entry]) => moddedShown || !entry.modded,
   );
+  const hiddenMatches = search
+    ? foundEntries.length - visibleEntries.length
+    : 0;
 
   const getAssetKey = (assetFile) => {
     let key = "character_to_codename";
@@ -91,6 +97,7 @@ export default function AssetPack(props) {
 
   useEffect(() => {
     setCharacterData({});
+    setSkinSelection({});
     if (asset && baseFiles) {
       let key = getAssetKey(asset);
 
@@ -106,13 +113,20 @@ export default function AssetPack(props) {
 
       document.title = `StreamHelperAssets - ${game}.${pack}`;
 
+      // Set when the visitor has moved on to another pack
+      let stale = false;
+
       fetch(
         `https://api.github.com/repos/joaorb64/StreamHelperAssets/contents/games/${game}/${assetName}`,
       )
         .then((response) => response.json())
-        .then((responseJson) => {
-          console.log(responseJson);
-          setGameFiles(responseJson);
+        .then((files) => {
+          if (stale) return;
+          if (!Array.isArray(files)) {
+            // Most likely GitHub's hourly limit for anonymous visitors
+            setError(files.message || "Could not list this pack");
+            return;
+          }
 
           let prefix = asset.prefix ? asset.prefix : "";
           let postfix = asset.postfix ? asset.postfix : "";
@@ -120,96 +134,43 @@ export default function AssetPack(props) {
           let allData = {};
 
           Object.entries(baseFiles[key]).forEach(([name, charData]) => {
-            allData[charData.codename] = charData;
-            allData[charData.codename].name = name;
+            const codename = charData.codename;
+            const start = `${prefix}${codename}${postfix}`;
+            const images = {};
 
-            let characterAssets = responseJson.filter((entry) => {
-              if (key == "stage_to_codename") {
-                return entry.name.startsWith(
-                  `${prefix}${charData.codename}${postfix}.`,
-                );
-              } else {
-                return entry.name.startsWith(
-                  `${prefix}${charData.codename}${postfix}`,
-                );
-              }
-            });
+            files
+              .filter((entry) =>
+                entry.name.startsWith(
+                  key == "stage_to_codename" ? `${start}.` : start,
+                ),
+              )
+              .forEach((file) => {
+                let skin = parseInt(file.name.replace(start, ""));
+                if (isNaN(skin)) skin = 0;
 
-            console.log(characterAssets);
+                const eyesights = asset.eyesights?.[codename];
+                images[skin] = {
+                  name: file.name,
+                  url: file.download_url,
+                  eyesight: eyesights?.[skin] || eyesights?.[0],
+                };
+              });
 
-            allData[charData.codename].images = {};
-
-            for (const [i, image] of characterAssets.entries()) {
-              let data = {
-                src: image,
-              };
-
-              let skinIndex = 0;
-
-              try {
-                let number = image.name.replace(
-                  `${prefix}${charData.codename}${postfix}`,
-                  "",
-                );
-                number = number.split(".")[0];
-                number = parseInt(number);
-                if (!isNaN(number)) skinIndex = number;
-              } catch (e) {
-                console.log(e);
-              }
-
-              if (asset.eyesights && asset.eyesights[charData.codename]) {
-                if (asset.eyesights[charData.codename][i]) {
-                  data.eyesight = asset.eyesights[charData.codename][i];
-                } else if (asset.eyesights[charData.codename][0]) {
-                  data.eyesight = asset.eyesights[charData.codename][0];
-                }
-              }
-
-              data.width = 256;
-              data.height = 256;
-
-              allData[charData.codename].images[skinIndex] = data;
-            }
-            skinSelection[charData.codename] = 0;
-            LoadAsset(charData, 0);
+            allData[codename] = { ...charData, name, images };
           });
 
           setCharacterData(allData);
         })
         .catch((error) => {
           console.error(error);
+          if (!stale) setError("Could not list this pack");
         });
+
+      return () => {
+        stale = true;
+      };
     }
-  }, [asset, baseFiles, game, pack]);
-
-  const LoadAsset = (characterData, skin) => {
-    let file = characterData.images[skin];
-
-    if (file) {
-      if (!file.src.name.endsWith("webm")) {
-        let img = new Image();
-        img.src = file.src.download_url;
-
-        img.onload = () => {
-          if (characterData.images[skin]) {
-            characterData.images[skin].width = img.naturalWidth;
-            characterData.images[skin].height = img.naturalHeight;
-            characterData.images[skin].url = img.src;
-            // setCharacterData(data);
-            forceUpdate();
-            // console.log(data);
-          }
-        };
-      } else {
-        if (characterData.images[skin]) {
-          characterData.images[skin].video = file.src.download_url;
-          // setCharacterData(data);
-          forceUpdate();
-        }
-      }
-    }
-  };
+  }, [asset, baseFiles]);
 
   return (
     <div>
@@ -361,6 +322,35 @@ export default function AssetPack(props) {
         </div>
       ) : null}
 
+      <input
+        type="search"
+        className="form-control search"
+        placeholder={
+          getAssetKey(asset) === "stage_to_codename"
+            ? "Search stages"
+            : "Search characters"
+        }
+        aria-label="Search this pack"
+        value={search}
+        onChange={(e) => setSearch(e.target.value)}
+      />
+      {hiddenMatches > 0 ? (
+        <p className="text-muted">
+          {hiddenMatches} more in modded content.{" "}
+          <button
+            type="button"
+            className="btn btn-link p-0 align-baseline"
+            onClick={() => setShowModded(true)}
+          >
+            Show
+          </button>
+        </p>
+      ) : null}
+      {error ? <div className="alert alert-warning">{error}</div> : null}
+      {!error && Object.keys(characterData).length === 0 ? (
+        <div className="spinner-border text-secondary" />
+      ) : null}
+
       {asset && baseFiles && characterData ? (
         <div
           style={{
@@ -369,205 +359,80 @@ export default function AssetPack(props) {
             justifyContent: "center",
           }}
         >
-          {visibleEntries.map(([codename, charData]) => (
-            <div class="card col-12 col-md-6 col-lg-4 col-xl-3">
-              <div class="card-body">
-                {charData.name != null ? (
-                  <>
-                    <h5 class="card-title">
-                      {charData.name}
-                      {charData.modded ? (
-                        <span className="badge bg-secondary ms-2">Modded</span>
-                      ) : null}
-                    </h5>
-                    <h6 class="card-subtitle text-muted">
-                      {charData.codename}
-                    </h6>
-                    {charData.images &&
-                      charData.images[skinSelection[charData.codename]] && (
-                        <div>
-                          <div
-                            class="card mb-2 mt-2"
-                            style={{ overflow: "hidden" }}
+          {visibleEntries.map(([codename, charData]) => {
+            const skin = skinSelection[codename] ?? Object.keys(charData.images)[0];
+            const image = charData.images[skin];
+
+            return (
+              <div
+                key={codename}
+                className="card col-12 col-md-6 col-lg-4 col-xl-3"
+              >
+                <div className="card-body">
+                  <h5 className="card-title">
+                    {charData.name}
+                    {charData.modded ? (
+                      <span className="badge bg-secondary ms-2">Modded</span>
+                    ) : null}
+                  </h5>
+                  <h6 className="card-subtitle text-muted">{codename}</h6>
+                  {image ? (
+                    <div>
+                      <div className="card mb-2 mt-2">
+                        <Preview
+                          key={image.url}
+                          url={image.url}
+                          isVideo={image.name.endsWith("webm")}
+                          eyesight={image.eyesight}
+                        />
+                      </div>
+                      <div
+                        className="btn-group btn-group-toggle"
+                        style={{
+                          flexWrap: "wrap",
+                          justifyContent: "center",
+                        }}
+                      >
+                        {Object.keys(charData.images).map((number) => (
+                          <button
+                            key={number}
+                            type="button"
+                            className={
+                              "btn btn-primary" +
+                              (skin == number ? " active" : "")
+                            }
+                            style={{ flexGrow: 0 }}
+                            onClick={() =>
+                              setSkinSelection({
+                                ...skinSelection,
+                                [codename]: number,
+                              })
+                            }
                           >
-                            <div
-                              style={{
-                                position: "relative",
-                                transformOrigin: "top left",
-                                transform: charData.images[
-                                  skinSelection[charData.codename]
-                                ]?.video
-                                  ? ""
-                                  : "scale(" +
-                                    Math.min(
-                                      256 /
-                                        charData.images[
-                                          skinSelection[charData.codename]
-                                        ].width,
-                                      256 /
-                                        charData.images[
-                                          skinSelection[charData.codename]
-                                        ].height,
-                                    ) +
-                                    ")",
-                                width: 256,
-                                height: 256,
-                              }}
-                            >
-                              <div
-                                style={{
-                                  top: 0,
-                                  left: 0,
-                                  width:
-                                    charData.images[
-                                      skinSelection[charData.codename]
-                                    ]?.width,
-                                  height:
-                                    charData.images[
-                                      skinSelection[charData.codename]
-                                    ]?.height,
-                                  position: "absolute",
-                                }}
-                              >
-                                <img
-                                  src={
-                                    charData.images[
-                                      skinSelection[charData.codename]
-                                    ].url
-                                  }
-                                  style={{
-                                    position: "absolute",
-                                    top: 0,
-                                    left: 0,
-                                  }}
-                                ></img>
-                                {charData.images[
-                                  skinSelection[charData.codename]
-                                ].video ? (
-                                  <video
-                                    controls
-                                    preload="metadata"
-                                    width={256}
-                                  >
-                                    <source
-                                      src={
-                                        charData.images[
-                                          skinSelection[charData.codename]
-                                        ].video + "#t=0"
-                                      }
-                                    ></source>
-                                  </video>
-                                ) : null}
-                                {charData.images[
-                                  skinSelection[charData.codename]
-                                ].eyesight ? (
-                                  <div
-                                    style={{
-                                      position: "absolute",
-                                      top: 0,
-                                      left: 0,
-                                      width: "100%",
-                                      height: "100%",
-                                      pointerEvents: "none",
-                                    }}
-                                  >
-                                    <div
-                                      style={{
-                                        left:
-                                          charData.images[
-                                            skinSelection[charData.codename]
-                                          ].eyesight.x - 1,
-                                        width: 0,
-                                        height: "100%",
-                                        borderLeft: "3px solid red",
-                                        position: "absolute",
-                                      }}
-                                    ></div>
-                                    <div
-                                      style={{
-                                        top:
-                                          charData.images[
-                                            skinSelection[charData.codename]
-                                          ].eyesight.y - 1,
-                                        width: "100%",
-                                        height: 0,
-                                        borderTop: "3px solid red",
-                                        position: "absolute",
-                                      }}
-                                    ></div>
-                                  </div>
-                                ) : null}
-                              </div>
+                            {number}
+                          </button>
+                        ))}
+                      </div>
+                      <div className="card-text mt-2">
+                        {asset.metadata?.map((meta) =>
+                          meta.values[codename] ? (
+                            <div key={meta.title} className="text-muted">
+                              {meta.title}: {meta.values[codename].value}
                             </div>
-                          </div>
-                          <div
-                            class="btn-group btn-group-toggle"
-                            style={{
-                              flexWrap: "wrap",
-                              justifyContent: "center",
-                            }}
-                          >
-                            {Object.entries(charData.images || {}).map(
-                              ([skin, skinData], index) => (
-                                <button
-                                  type="button"
-                                  class={
-                                    "btn btn-primary" +
-                                    (skinSelection[charData.codename] == skin
-                                      ? " active"
-                                      : "")
-                                  }
-                                  style={{
-                                    flexGrow: 0,
-                                  }}
-                                  onClick={() => {
-                                    skinSelection[charData.codename] = skin;
-                                    setSkinSelection(skinSelection);
-                                    LoadAsset(charData, skin);
-                                    forceUpdate();
-                                  }}
-                                >
-                                  {skin}
-                                </button>
-                              ),
-                            )}
-                          </div>
-                          <p class="card-text mt-2">
-                            {asset.metadata && (
-                              <p class="card-subtitle text-muted">
-                                {asset.metadata.map((meta) => (
-                                  <>
-                                    {meta.values[charData.codename] && (
-                                      <div>
-                                        {meta.title}:{" "}
-                                        {meta.values[charData.codename].value}
-                                      </div>
-                                    )}
-                                  </>
-                                ))}
-                              </p>
-                            )}
-                            <a
-                              href={
-                                charData.images[
-                                  skinSelection[charData.codename]
-                                ].url
-                              }
-                              download
-                              target="_blank"
-                            >
-                              <span class="badge bg-primary">
-                                <FaDownload /> Download
-                              </span>
-                            </a>
-                          </p>
-                        </div>
-                      )}
-                  </>
-                ) : null}
+                          ) : null,
+                        )}
+                        <a href={image.url} download target="_blank">
+                          <span className="badge bg-primary">
+                            <FaDownload /> Download
+                          </span>
+                        </a>
+                      </div>
+                    </div>
+                  ) : null}
+                </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       ) : null}
     </div>

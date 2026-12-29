@@ -36,3 +36,73 @@
     transform: rotate(360deg);
   }
 }
+
+.preview {
+  position: relative;
+  width: 256px;
+  max-width: 100%;
+  height: 256px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.preview-spinner {
+  position: absolute;
+  top: calc(50% - 1rem);
+  left: 0;
+  right: 0;
+  margin: auto;
+}
+
+.preview-picture {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: top left;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.preview-picture.loaded {
+  opacity: 1;
+}
+
+.preview-picture img {
+  display: block;
+}
+
+.eyesight-v,
+.eyesight-h {
+  position: absolute;
+  pointer-events: none;
+}
+
+.eyesight-v {
+  top: 0;
+  height: 100%;
+  border-left: 3px solid red;
+}
+
+.eyesight-h {
+  left: 0;
+  width: 100%;
+  border-top: 3px solid red;
+}
+
+.game-logo {
+  flex-shrink: 0;
+  width: 100px;
+  height: 64px;
+  object-fit: contain;
+}
+
+/* Lets the browser skip laying out games that are off screen */
+.game-item {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 90px;
+}
+
+.search {
+  max-width: 420px;
+  margin: 0 auto 16px;
+}

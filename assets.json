@@ -7643,17 +7643,17 @@
             },
             "full": {
                 "credits": "@joao_shino for all crops",
-                "description": "1P mode pose renders, all costumes",
+                "description": "1P mode pose renders, all costumes, sized as on the 1P VS screen",
                 "files": {
                     "ssb64.full.7z.001": {
                         "name": "ssb64.full.7z.001",
-                        "size": 125271031
+                        "size": 186059168
                     }
                 },
                 "has_eyesight_data": true,
                 "has_stage_data": false,
                 "name": "3D renders",
-                "version": "26.12.29.65947"
+                "version": "26.12.29.68051"
             },
             "portrait": {
                 "credits": null,
